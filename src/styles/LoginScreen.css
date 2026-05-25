@@ -21,7 +21,7 @@ html {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 20px 20px;
+  padding: 15px 20px;
   background-color: #ffffff;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
@@ -43,15 +43,10 @@ html {
 .login-form {
   width: 100%;
   max-width: 350px;
-
   background-color: white;
-
-  padding: 35px;
-
+  padding: 30px;
   border-radius: 10px;
-
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -63,20 +58,21 @@ html {
   gap: 8px;
 }
 
+.Reset {
+  display: flex;
+  font-size: 14px;
+}
+
 .form-group label {
   font-weight: bold;
   color: #333;
 }
 
 .form-group input {
-  padding: 12px;
-
+  padding: 10px;
   border: 1px solid #ccc;
-
   border-radius: 6px;
-
-  font-size: 15px;
-
+  font-size: 14px;
   transition: border-color 0.2s;
 }
 
@@ -86,24 +82,14 @@ html {
 }
 
 .login-button {
-  margin-top: 10px;
-
   padding: 12px;
-
   border: none;
-
   border-radius: 6px;
-
   background-color: #6f42c1;
-
   color: white;
-
   font-size: 16px;
-
   font-weight: bold;
-
   cursor: pointer;
-
   transition: background-color 0.2s;
 }
 
@@ -113,21 +99,15 @@ html {
 
 .login-footer {
   background-color: #2d1b4e;
-
-  padding: 20px;
-
+  padding: 14px;
   text-align: center;
-
   margin-top: auto;
 }
 
 .login-footer a {
   color: #d6c5ff;
-
   text-decoration: none;
-
   font-weight: bold;
-
   transition: color 0.2s;
 }
 

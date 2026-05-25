@@ -24,7 +24,7 @@ function Register() {
                 <form className="register-form">
 
                     <div className="form-group">
-                        <label htmlFor="email">Email</label>
+                        <label htmlFor="user-email">Email</label>
 
                         <input
                             id="email"
@@ -37,7 +37,7 @@ function Register() {
                     </div>
 
                     <div className="form-group">
-                        <label htmlFor="cnpj">CNPJ</label>
+                        <label htmlFor="company-cnpj">CNPJ</label>
 
                         <input
                             id="cnpj"
@@ -50,7 +50,7 @@ function Register() {
                     </div>
 
                     <div className="form-group">
-                        <label htmlFor="password">Senha</label>
+                        <label htmlFor="user-password">Senha</label>
 
                         <input
                             id="password"

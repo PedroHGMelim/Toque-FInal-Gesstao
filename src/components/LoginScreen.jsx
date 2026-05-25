@@ -31,7 +31,7 @@ function Login() {
                 <form className="login-form">
 
                     <div className="form-group">
-                        <label htmlFor="email">Email</label>
+                        <label htmlFor="user-email">Email</label>
 
                         <input
                             id="email"
@@ -44,7 +44,7 @@ function Login() {
                     </div>
 
                     <div className="form-group">
-                        <label htmlFor="password">Senha</label>
+                        <label htmlFor="user-password">Senha</label>
 
                         <input
                             id="password"
@@ -54,6 +54,10 @@ function Login() {
                             onChange={(e) => setPassword(e.target.value)}
                             required
                         />
+
+                        <Link to="/ResetPassword" className="Reset">
+                            Esqueceu sua senha?
+                        </Link>
                     </div>
 
                     <button
