@@ -3,7 +3,7 @@ import { Route, Routes, BrowserRouter } from "react-router-dom";
 
 import Login from "./components/LoginScreen";
 import Register from "./components/RegisterScreen";
-import PasswordReset from "./components/PasswordResetScreen";
+import ResetPassword from "./components/ResetPasswordScreen";
 
 function AppRoutes() {
    return(
@@ -11,7 +11,7 @@ function AppRoutes() {
             <Routes>
                 <Route element={<Login />} path="/" />
                 <Route element={<Register />} path="/Register" />
-                <Route element={<PasswordReset />} path="/ResetPassword"/>
+                <Route element={<ResetPassword />} path="/ResetPassword"/>
             </Routes>
        </BrowserRouter>
    )
