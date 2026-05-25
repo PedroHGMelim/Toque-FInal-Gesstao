@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import '../styles/ResetPasswordScreen.css';
 import logo from '../assets/logo_toque-final-104h.png';
@@ -9,11 +9,20 @@ function ResetPassword() {
     const [confirmationpassword, setConfirmationPassword] = useState('');
     const [error, setError] = useState('');
 
-    if(newpassword !== confirmationpassword) {
-        setError("Erro ao resetar a senha: Senhas não correspondem");
-    } else {
+    const passwordError =
+        newpassword && confirmationpassword && newpassword !== confirmationpassword ? 'Erro ao resetar a senha: Senhas não correspondem' : '';
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+
+        if (newpassword !== confirmationpassword) {
+            setError('Erro ao resetar a senha: Senhas não correspondem');
+            return;
+        }
+
         setError('');
-    }
+        // lógica de resetar senha (lembrete para depois)
+    };
 
     return (
         <div className="reset-page">
@@ -28,7 +37,7 @@ function ResetPassword() {
 
             <main className="reset-container">
 
-                <form className="reset-form">
+                <form className="reset-form" onSubmit={handleSubmit}>
 
                     <div className="form-group">
                         <label htmlFor="user-email">Email</label>
@@ -48,8 +57,8 @@ function ResetPassword() {
 
                         <input
                             id="newpassword"
-                            type="text"
-                            placeholder="Digite o CNPJ da sua empresa"
+                            type="password"
+                            placeholder="Digite a sua nova senha"
                             value={newpassword}
                             onChange={(e) => setNewPassword(e.target.value)}
                             required
@@ -69,12 +78,11 @@ function ResetPassword() {
                         />
                     </div>
 
-                    {error}
+                    {(passwordError || error) && (
+                        <p className="error">{passwordError || error}</p>
+                    )}
 
-                    <button
-                        type="submit"
-                        className="reset-button"
-                    >
+                    <button type="submit" className="reset-button">
                         Redefinir Senha
                     </button>
 

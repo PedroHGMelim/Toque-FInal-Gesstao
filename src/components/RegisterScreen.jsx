@@ -62,10 +62,7 @@ function Register() {
                         />
                     </div>
 
-                    <button
-                        type="submit"
-                        className="register-button"
-                    >
+                    <button type="submit" className="register-button">
                         Registrar
                     </button>
 

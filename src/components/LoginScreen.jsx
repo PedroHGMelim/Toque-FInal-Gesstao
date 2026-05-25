@@ -60,10 +60,7 @@ function Login() {
                         </Link>
                     </div>
 
-                    <button
-                        type="submit"
-                        className="login-button"
-                    >
+                    <button type="submit" className="login-button">
                         Entrar
                     </button>
 
