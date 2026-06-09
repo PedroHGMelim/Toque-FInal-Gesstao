@@ -94,7 +94,7 @@ function ResetPassword() {
                 <Link to="/">
                     Lembra sua senha? Entre por aqui
                 </Link>
-                <br>
+                <br />
                 <Link to="/Register">
                     Não tem uma conta? Registre-se aqui
                 </Link>
