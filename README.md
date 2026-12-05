@@ -54,7 +54,7 @@ O desenvolvimento do projeto seguiu etapas estruturadas:
 * **React Router DOM 7** - Roteamento SPA e proteção de rotas autenticadas.
 * **CSS3 Puro** - Estilização responsiva fiel ao protótipo do Figma e folha de estilos dedicada para impressão (`@media print`).
 * **Web Storage API (`localStorage`)** - Armazenamento estruturado no navegador para usuários, sessão, clientes e orçamentos.
-* **Apoio de Inteligência Artificial** - Utilizado como suporte no desenvolvimento e refinamento da lógica, documentação do projeto e correção de erros.
+* * **Apoio da Inteligência Artificial (Google Gemini)** — Ferramenta de IA generativa utilizada como assistente de desenvolvimento para apoio na estruturação dos componentes, refinamento da lógica (busca inteligente, máscaras e layout de impressão em PDF), correção de erros, suporte no deploy na Vercel e revisão da documentação do projeto.
 
 ---
 
