@@ -1,0 +1,305 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(20, 12, 36, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 680px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background-color: #9b87d3;
+  color: #ffffff;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.modal-close-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.modal-close-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.client-form {
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.client-form-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+
+.cf-field {
+  grid-column: span 3;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cf-field.cf-full {
+  grid-column: span 6;
+}
+
+.cf-field.cf-two-thirds {
+  grid-column: span 4;
+}
+
+.cf-field.cf-one-third {
+  grid-column: span 2;
+}
+
+.cf-section-title {
+  grid-column: span 6;
+  font-size: 15px;
+  font-weight: 700;
+  color: #6f42c1;
+  border-bottom: 1px solid #e2daf5;
+  padding-bottom: 6px;
+  margin-top: 6px;
+}
+
+.cf-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.cf-field input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+  color: #222222;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.cf-field input:focus {
+  outline: none;
+  border-color: #6f42c1;
+  box-shadow: 0 0 0 3px rgba(111, 66, 193, 0.14);
+}
+
+.cf-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: #fdecea;
+  color: #b52a37;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cf-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 6px;
+}
+
+.cf-btn-primary,
+.cf-btn-secondary {
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.cf-btn-primary {
+  background-color: #6f42c1;
+  color: #ffffff;
+}
+
+.cf-btn-primary:hover {
+  background-color: #5a32a3;
+}
+
+.cf-btn-secondary {
+  background-color: #e4e4e7;
+  color: #333333;
+}
+
+.cf-btn-secondary:hover {
+  background-color: #d4d4d8;
+}
+
+/* Página dedicada /CadastrarCliente */
+.client-form-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+.app-brand-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px 20px;
+  background-color: #9b87d3;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.app-brand-logo {
+  width: 230px;
+  max-width: 72vw;
+  height: auto;
+  cursor: pointer;
+}
+
+.cf-subbar {
+  width: 100%;
+  background-color: #efefef;
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cf-back-btn {
+  background-color: #ffffff;
+  color: #2d1b4e;
+  border: 1px solid #cfc4ea;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cf-back-btn:hover {
+  background-color: #f3effc;
+}
+
+.cf-subbar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.cf-logout-btn {
+  background: transparent;
+  border: 1px solid #b8a9dc;
+  color: #2d1b4e;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cf-logout-btn:hover {
+  background-color: #6f42c1;
+  border-color: #6f42c1;
+  color: #ffffff;
+}
+
+.cf-page-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 32px 20px;
+}
+
+.cf-page-card {
+  width: 100%;
+  max-width: 720px;
+  background-color: #efefef;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.cf-page-card h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  color: #2d1b4e;
+}
+
+.cf-subtitle {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: #555555;
+}
+
+.cf-page-card .client-form {
+  padding: 12px 0 0;
+}
+
+@media (max-width: 640px) {
+  .cf-field,
+  .cf-field.cf-two-thirds,
+  .cf-field.cf-one-third {
+    grid-column: span 6;
+  }
+
+  .cf-actions {
+    flex-direction: column-reverse;
+  }
+
+  .cf-btn-primary,
+  .cf-btn-secondary {
+    width: 100%;
+  }
+
+  .cf-subbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 16px;
+  }
+
+  .cf-subbar-user {
+    justify-content: space-between;
+  }
+}
