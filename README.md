@@ -12,7 +12,7 @@ Sistema web desenvolvido para centralizar a gestão de clientes, endereços de o
 ## 2. Integrante
 * **Nome:** Pedro Henrique Giannaccini Melim
 * **RM:** 20240320
-* **Instituição:** Etec Bento Quirino — 3º DS-AMS (Desenvolvimento de Sistemas — Articulado Médio Superior)
+* **Instituição:** Etec Bento Quirino - 3º DS-AMS (Desenvolvimento de Sistemas - Articulado Médio Superior)
 
 ---
 
@@ -49,12 +49,12 @@ O desenvolvimento do projeto seguiu etapas estruturadas:
 ---
 
 ## 6. Tecnologias Utilizadas
-* **React 19** — Construção da interface declarativa e gerenciamento de estados.
-* **Vite** — Empacotador (*bundler*) e servidor de desenvolvimento de alta performance.
-* **React Router DOM 7** — Roteamento SPA e proteção de rotas autenticadas.
-* **CSS3 Puro** — Estilização responsiva fiel ao protótipo do Figma e folha de estilos dedicada para impressão (`@media print`).
-* **Web Storage API (`localStorage`)** — Armazenamento estruturado no navegador para usuários, sessão, clientes e orçamentos.
-* **Apoio de Inteligência Artificial** — Utilizado como suporte no desenvolvimento, estruturação de componentes, refinamento de lógica e documentação do projeto.
+* **React 19** - Construção da interface declarativa e gerenciamento de estados.
+* **Vite** - Empacotador (*bundler*) e servidor de desenvolvimento de alta performance.
+* **React Router DOM 7** - Roteamento SPA e proteção de rotas autenticadas.
+* **CSS3 Puro** - Estilização responsiva fiel ao protótipo do Figma e folha de estilos dedicada para impressão (`@media print`).
+* **Web Storage API (`localStorage`)** - Armazenamento estruturado no navegador para usuários, sessão, clientes e orçamentos.
+* **Apoio de Inteligência Artificial** - Utilizado como suporte no desenvolvimento e refinamento da lógica, documentação do projeto e correção de erros.
 
 ---
 
