@@ -60,11 +60,9 @@ O desenvolvimento do projeto seguiu etapas estruturadas:
 
 ## 7. Aplicação Online e Ambiente de Implementação
 
-* **Link da Aplicação Online:** `[INSIRA AQUI O LINK DA HOSPEDAGEM — EX.: https://toque-final-gesstao.vercel.app]`
+* **Link da Aplicação Online:** `https://toque-final-gesstao.vercel.app`
 * **Repositório GitHub:** `https://github.com/Toque-Final-Gesstao/projeto-PWIII`
 * **Ambiente de Implementação:** Aplicação **SPA (Single Page Application)** compilada com **Vite** (`npm run build`) e hospedada em nuvem via **CDN** (como Vercel ou Netlify), executada diretamente no navegador do cliente com persistência local em `localStorage`.
-
-> **Observação para deploy na Vercel/Netlify:** Caso utilize rotas diretas (como `/Home` ou `/Cliente/:id`) em produção, adicione um arquivo `vercel.json` na raiz do projeto com rewrite para `/index.html` para evitar erro 404 ao recarregar páginas internas.
 
 ---
 
